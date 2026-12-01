@@ -1,18 +1,86 @@
-# 💫 About Me:
-👋 Hi, I'm Sina!<br>🎓 Electrical Engineering - Electronics<br>⚡ Passionate about circuit design, microcontroller programming , and embedded systems development<br>💡 Currently learning Altium Designer and  programming to enhance my hardware design skills<br>📌 Aiming to sharpen my skills, work on real-world projects<br>🔗 Let's connect!<br>📬 Email: sina.fateh81@gmail.com<br>
+# Hi, I'm Sina Fateh 👋
+
+### Electrical Engineering Student | Embedded Systems Developer
+
+I'm an Electrical Engineering student specializing in Electronics, passionate about embedded systems, firmware development, and electronic hardware design.
+
+I enjoy turning engineering concepts into practical projects — from low-level microcontroller programming to designing and developing embedded electronic systems.
+
+My main focus is building a strong foundation in both hardware and firmware, with an emphasis on efficient, reliable, and well-structured engineering solutions.
+
+---
+
+### ⚡ What I'm Focused On
+
+- **Embedded Systems:** Microcontroller programming and firmware development.
+- **Electronics:** Digital circuit design and hardware development.
+- **Firmware Engineering:** Embedded C/C++, peripheral interfacing, and low-level programming.
+- **IoT & Connectivity:** ESP32-based systems and lightweight communication protocols.
+- **Research & Development:** Exploring practical engineering solutions and resource-efficient designs.
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
 
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sina.fateh81@gmail.com) 
+\
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sinafateh&theme=material-palenight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=sinafateh&theme=material-palenight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sinafateh&theme=material-palenight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sinafateh&limit=5&theme=blue_navy&combine_all_yearly_contributions=true)
+**Microcontrollers & Platforms**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+\
+
+
+**Development Tools & Frameworks**
+
+
+
+\
+
+
+---
+
+### 🚀 Featured Projects
+
+| Project                         | Description                                                                                  | Status                 |
+| ------------------------------- | -------------------------------------------------------------------------------------------- | ---------------------- |
+| **ATmega32 Embedded Interface** | Embedded C project integrating 74HC595 shift register and 16×2 LCD.                          | Completed              |
+| **ESP32-S3 Vision System**      | Exploring camera-based color detection and TinyML gesture recognition.                       | In Progress            |
+| **Aso Desk Mate**               | A desktop assistant built around ESP-based hardware, OLED display, and interactive features. | In Progress            |
+| **ESP32 Oscilloscope**          | Exploring a low-cost oscilloscope and signal analysis platform.                              | Research & Development |
+| **IoT Protocol Benchmarking**   | Comparative study of MQTT, CoAP, and HTTP on resource-constrained devices.                   | Research               |
+
+---
+
+### 📚 Academic Interests
+
+- Embedded Systems Architecture
+- Digital Electronics & Logic Design
+- Microcontroller-Based Systems
+- Signal Processing & Data Acquisition
+- Hardware Optimization
+- Real-Time Embedded Systems
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sinafateh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sinafateh\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=sinafateh&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=sinafateh\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sinafateh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sinafateh\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+### 🤝 Let's Connect
+
+I'm always interested in connecting with engineers, developers, and researchers working in electronics and embedded systems.
+
+📧 **Email:** [sina.fateh81@gmail.com](mailto\:sina.fateh81@gmail.com)
+
+---
+
+\<p align="center">
+&#x20; \<i>"Building things, understanding how they work, and making them better."\</i>
+\</p>
