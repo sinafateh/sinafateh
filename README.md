@@ -65,11 +65,16 @@ My main focus is building a strong foundation in both hardware and firmware, wit
 
 ---
 
+
 ### 📊 GitHub Statistics
 
-| GitHub Stats | Contribution Streak |
-|:---:|:---:|
-| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sinafateh&show_icons=true&theme=tokyonight&hide_border=true) | ![GitHub Streak](https://streak-stats.demolab.com/?user=sinafateh&theme=tokyonight&hide_border=true) |
+<p align="center">
+  <img
+    src="./github-metrics.svg"
+    alt="GitHub Metrics"
+    width="100%"
+  />
+</p>
 
 **Most Used Languages**
 
