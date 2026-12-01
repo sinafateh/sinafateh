@@ -110,10 +110,17 @@ The study focuses on evaluating communication performance, resource consumption,
 
 ---
 
+
 ## 📊 GitHub Overview
 
 <p align="center">
-  <img src="./github-metrics.svg" width="100%" alt="GitHub Metrics" />
+  <img src="./github-metrics.svg" width="100%" alt="GitHub Overview">
+</p>
+
+## 💻 Most Used Languages
+
+<p align="center">
+  <img src="./github-languages.svg" width="70%" alt="Most Used Languages">
 </p>
 
 ---
