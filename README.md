@@ -67,9 +67,13 @@ My main focus is building a strong foundation in both hardware and firmware, wit
 
 ### 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=sinafateh&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sinafateh\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=sinafateh&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=sinafateh\&theme=tokyonight\&hide_border=true)" /> \</p>
+| GitHub Stats | Contribution Streak |
+|:---:|:---:|
+| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sinafateh&show_icons=true&theme=tokyonight&hide_border=true) | ![GitHub Streak](https://streak-stats.demolab.com/?user=sinafateh&theme=tokyonight&hide_border=true) |
 
-\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sinafateh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sinafateh\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+**Most Used Languages**
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sinafateh&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
 
 ---
 
