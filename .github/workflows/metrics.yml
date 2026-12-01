@@ -8,7 +8,6 @@ on:
   push:
     branches:
       - main
-      - master
 
 jobs:
   github-metrics:
@@ -34,6 +33,5 @@ jobs:
           plugin_languages_details: percentage, bytes-size
 
           config_timezone: Asia/Tehran
-          config_theme: tokyonight
           config_display: columns
           config_animations: no
