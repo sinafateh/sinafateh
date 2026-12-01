@@ -1,95 +1,133 @@
 # Hi, I'm Sina Fateh 👋
 
-### Electrical Engineering Student | Embedded Systems Developer
+### Electrical Engineering Student | Embedded Systems & Firmware Developer
 
-I'm an Electrical Engineering student specializing in Electronics, passionate about embedded systems, firmware development, and electronic hardware design.
+I'm an Electrical Engineering student specializing in Electronics, with a strong interest in embedded systems, firmware development, and electronic hardware design.
 
-I enjoy turning engineering concepts into practical projects — from low-level microcontroller programming to designing and developing embedded electronic systems.
+I enjoy working at the intersection of software and hardware — from programming microcontrollers and developing firmware to designing electronic systems and exploring practical engineering solutions.
 
-My main focus is building a strong foundation in both hardware and firmware, with an emphasis on efficient, reliable, and well-structured engineering solutions.
+I'm continuously improving my skills through hands-on projects, technical research, and experimentation with embedded platforms.
 
 ---
 
-### ⚡ What I'm Focused On
+## 🔧 Areas of Interest
 
-- **Embedded Systems:** Microcontroller programming and firmware development.
-- **Electronics:** Digital circuit design and hardware development.
-- **Firmware Engineering:** Embedded C/C++, peripheral interfacing, and low-level programming.
-- **IoT & Connectivity:** ESP32-based systems and lightweight communication protocols.
-- **Research & Development:** Exploring practical engineering solutions and resource-efficient designs.
+- Embedded Systems & Firmware Development
+- Microcontrollers and ARM-based Systems
+- Digital Electronics and Hardware Design
+- IoT Systems and Communication Protocols
+- TinyML and Edge Computing
+- Electronic Circuit Design and R&D
 
-### 🛠️ Technical Skills
+---
+
+## 💻 Technical Skills
 
 **Programming Languages**
 
-
-\
-
+- C / C++
+- Python
 
 **Microcontrollers & Platforms**
 
+- ESP32 / ESP32-S3
+- STM32
+- AVR / ATmega
 
+**Development Frameworks**
 
-\
+- Arduino Framework
+- ESP-IDF
+- CodeVisionAVR
 
+**Hardware & Engineering Tools**
 
-**Development Tools & Frameworks**
+- Altium Designer
+- Digital Circuit Design
+- Embedded Hardware Prototyping
 
+**Development Tools**
 
-
-\
-
-
----
-
-### 🚀 Featured Projects
-
-| Project                         | Description                                                                                  | Status                 |
-| ------------------------------- | -------------------------------------------------------------------------------------------- | ---------------------- |
-| **ATmega32 Embedded Interface** | Embedded C project integrating 74HC595 shift register and 16×2 LCD.                          | Completed              |
-| **ESP32-S3 Vision System**      | Exploring camera-based color detection and TinyML gesture recognition.                       | In Progress            |
-| **Aso Desk Mate**               | A desktop assistant built around ESP-based hardware, OLED display, and interactive features. | In Progress            |
-| **ESP32 Oscilloscope**          | Exploring a low-cost oscilloscope and signal analysis platform.                              | Research & Development |
-| **IoT Protocol Benchmarking**   | Comparative study of MQTT, CoAP, and HTTP on resource-constrained devices.                   | Research               |
+- Git & GitHub
+- VS Code
 
 ---
 
-### 📚 Academic Interests
+## 🚀 Selected Projects
 
-- Embedded Systems Architecture
-- Digital Electronics & Logic Design
-- Microcontroller-Based Systems
-- Signal Processing & Data Acquisition
-- Hardware Optimization
-- Real-Time Embedded Systems
+### 1. ESP32-S3 TinyML Vision System
+**Status:** In Progress
+
+An embedded vision project based on ESP32-S3-CAM, focusing on lightweight machine learning and image processing.
+
+Key objectives:
+- Gesture classification using TinyML.
+- Color detection and recognition.
+- Real-time processing on resource-constrained hardware.
+- Controlling onboard RGB LED states based on detected gestures and colors.
+
+**Technologies:** ESP32-S3, ESP-IDF, Embedded C/C++, TinyML.
+
+### 2. Aso Desk Mate
+**Status:** In Progress
+
+A compact desktop assistant built around ESP32, designed to combine useful everyday features with an interactive OLED-based interface.
+
+Planned features include:
+- Pomodoro timer with configurable settings.
+- Local reminders.
+- Weather information.
+- Web-based configuration.
+- OTA firmware updates.
+
+**Technologies:** ESP32, Embedded C++, OLED, Wi-Fi, Web Server.
+
+### 3. ATmega32 Shift Register & LCD Interface
+**Status:** Completed
+
+A microcontroller-based project integrating an ATmega32 with a 74HC595 shift register to control a 16×2 LCD using a reduced number of GPIO pins.
+
+Implemented:
+- Serial-to-parallel communication using 74HC595.
+- 4-bit LCD interfacing.
+- GPIO-efficient hardware control.
+
+**Technologies:** ATmega32, 74HC595, Embedded C, CodeVisionAVR.
 
 ---
 
+## 🔬 Research & Development
 
-### 📊 GitHub Statistics
+### Low-Cost ESP32-Based Oscilloscope
+
+Exploring the design of a low-cost oscilloscope and signal analysis platform using ESP32-based hardware, with an emphasis on practical measurement capabilities and communication protocol analysis.
+
+### Lightweight IoT Communication Protocols
+
+Comparative research on MQTT, CoAP, and HTTP for resource-constrained IoT devices.
+
+The study focuses on evaluating communication performance, resource consumption, and practical implementation on ESP32-S3.
+
+---
+
+## 📊 GitHub Overview
 
 <p align="center">
-  <img
-    src="./github-metrics.svg"
-    alt="GitHub Metrics"
-    width="100%"
-  />
+  <img src="./github-metrics.svg" width="100%" alt="GitHub Metrics" />
 </p>
 
-**Most Used Languages**
+---
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sinafateh&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
+## 🤝 Connect With Me
+
+- **GitHub:** [@sinafateh](https://github.com/sinafateh)
+
+I'm always interested in embedded systems, electronics, firmware development, and collaborative engineering projects.
+
+Feel free to explore my repositories and connect with me!
 
 ---
 
-### 🤝 Let's Connect
-
-I'm always interested in connecting with engineers, developers, and researchers working in electronics and embedded systems.
-
-📧 **Email:** [sina.fateh81@gmail.com](mailto\:sina.fateh81@gmail.com)
-
----
-
-\<p align="center">
-&#x20; \<i>"Building things, understanding how they work, and making them better."\</i>
-\</p>
+<p align="center">
+  <i>Building, learning, and engineering one project at a time.</i>
+</p>
